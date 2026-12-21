@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马上跳转到精工厂_精密制造源头工厂导航_精密加工供应链平台</title>
+<meta name="description" content="马上跳转到精工厂，聚合精密制造源头工厂与加工资源，提供车削、铣削、钣金、注塑等工艺导航与供应链对接，帮助采购快速匹配优质产能。">
+<meta name="keywords" content="马上跳转到精工厂,精工厂,精密制造,源头工厂,精密加工,供应链">
+<link rel="canonical" href="https://www.jinggongchang.example/">
+<meta property="og:title" content="马上跳转到精工厂_精密制造源头工厂导航">
+<meta property="og:description" content="一键跳转精工厂，快速检索精密加工源头工厂，覆盖CNC、钣金、压铸、注塑与非标定制。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "精工厂",
+  "alternateName": "马上跳转到精工厂",
+  "url": "https://www.jinggongchang.example/",
+  "description": "精工厂是面向采购与工程师的精密制造源头工厂导航平台，聚合CNC加工、钣金、压铸、注塑与非标定制产能。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "精工厂",
+    "url": "https://www.jinggongchang.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#12327e;
+  --brand-light:#e8f0ff;
+  --accent:#0ea5a4;
+  --accent-soft:#e2f7f6;
+  --ink:#111827;
+  --ink-2:#374151;
+  --ink-3:#6b7280;
+  --line:#e4e8f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(17,24,39,.07);
+  --shadow-hover:0 14px 36px rgba(17,24,39,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1200px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip-link:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.32rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(29,78,216,.28);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:9px 13px;font-size:1rem;cursor:pointer;color:var(--ink-2);
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+.main-nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  padding:8px 13px;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(14,165,164,.18),transparent 60%),
+    radial-gradient(760px 400px at 8% 110%,rgba(29,78,216,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff,#eef3fd);
+  padding:clamp(42px,6vw,86px) 0 clamp(40px,5vw,70px);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--accent-soft);color:#0b6f6e;border:1px solid #bfeae8;
+  padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:18px;
+}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.35)}}
+.hero h1{font-size:clamp(1.85rem,3.6vw,2.85rem);letter-spacing:-.5px;color:var(--ink)}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.35vw,1.13rem);color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  border-radius:11px;padding:13px 24px;font-weight:700;font-size:.98rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(29,78,216,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 12px 28px rgba(29,78,216,.38)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c9d7f5}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.6rem);color:var(--brand-dark)}
+.stat span{font-size:.83rem;color:var(--ink-3)}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  box-shadow:0 20px 50px rgba(29,78,216,.13);
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-visual figcaption{
+  padding:14px 18px;font-size:.86rem;color:var(--ink-3);border-top:1px solid var(--line);
+  background:#fbfcff;
+}
+
+/* Sections */
+section{padding:clamp(46px,6vw,86px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(26px,3.5vw,44px)}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:1.6px;text-transform:uppercase;display:block;margin-bottom:8px}
+.section-head h2{font-size:clamp(1.45rem,2.5vw,2.05rem);color:var(--ink)}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* Quick jump */
+.jump-panel{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(24px,3.5vw,40px);
+  box-shadow:0 18px 44px rgba(18,50,126,.28);
+}
+.jump-panel h2{color:#fff;font-size:clamp(1.3rem,2.2vw,1.75rem)}
+.jump-panel p{color:#d8e3fb;max-width:52em}
+.jump-form{display:grid;grid-template-columns:1.4fr auto;gap:12px;margin-top:22px}
+.jump-form input,.jump-form select{
+  border:none;border-radius:11px;padding:14px 16px;font-size:.98rem;font-family:inherit;color:var(--ink);
+  background:#fff;width:100%;
+}
+.jump-form select{min-width:0}
+.jump-actions{display:grid;grid-template-columns:1.4fr .7fr auto;gap:12px;margin-top:12px}
+.btn-jump{background:var(--accent);color:#04302f;font-weight:800}
+.btn-jump:hover{background:#0bc4c2;transform:translateY(-2px)}
+.jump-result{
+  margin-top:18px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:12px;padding:14px 16px;font-size:.92rem;color:#eaf1ff;min-height:52px;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.jump-result strong{color:#fff}
+.jump-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.jump-chips button{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;
+  border-radius:999px;padding:7px 15px;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,transform .2s;
+}
+.jump-chips button:hover{background:rgba(255,255,255,.3);transform:translateY(-1px)}
+
+/* Category grid */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d7f7}
+.card h3{font-size:1.06rem;margin-bottom:.5em;color:var(--brand-dark)}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;
+  background:var(--brand-light);color:var(--brand);font-weight:800;font-size:1rem;
+}
+.card.tint .icon{background:var(--accent-soft);color:#0b6f6e}
+
+/* Filter + list */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:12px 16px;border:1px solid var(--line);border-radius:11px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(29,78,216,.14)}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 17px;
+  font-size:.88rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.factory-list{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.factory{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.factory:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.factory img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.factory-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.factory-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{background:var(--brand-light);color:var(--brand-dark);border-radius:6px;padding:3px 10px;font-size:.78rem;font-weight:600}
+.tag.teal{background:var(--accent-soft);color:#0b6f6e}
+.factory h3{font-size:1.05rem;margin-bottom:.4em}
+.factory p{font-size:.9rem;color:var(--ink-2);flex:1}
+.factory-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.meta-info{font-size:.82rem;color:var(--ink-3)}
+.meta-info b{color:var(--brand-dark)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:7px 14px;font-size:.85rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+  transition:all .2s;
+}
+.like-btn:hover{border-color:#f0a8a8;color:#d94848}
+.like-btn.liked{background:#ffecec;border-color:#f5b5b5;color:#d94848;font-weight:700}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:34px 0}
+
+/* Process steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#c3d3f5;display:block;margin-bottom:6px;
+}
+.step h3{font-size:1rem;color:var(--brand-dark)}
+.step p{font-size:.89rem;color:var(--ink-2);margin:0}
+
+/* News */
+.news-list{display:grid;gap:16px}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:18px 22px;transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow-hover);transform:translateX(4px)}
+.news-item time{font-size:.82rem;color:var(--ink-3)}
+.news-item h3{font-size:1.02rem;margin:.35em 0 .4em}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;
+  padding:0 20px;transition:border-color .2s;
+}
+.faq details[open]{border-color:#c4d6f8;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:16px 30px 16px 0;font-weight:700;font-size:.98rem;color:var(--brand-dark);
+  list-style:none;position:relative;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:400;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq details p{font-size:.92rem;color:var(--ink-2);padding-bottom:18px;margin:0}
+
+/* CTA banner */
+.cta-band{
+  background:linear-gradient(120deg,#eef4ff,#e5f6f5);border:1px solid var(--line);
+  border-radius:20px;padding:clamp(26px,3.6vw,44px);display:grid;grid-template-columns:1.3fr auto;
+  gap:24px;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.3rem,2.2vw,1.8rem);margin-bottom:.4em}
+.cta-band p{color:var(--ink-2);margin:0;max-width:48em}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:#0f1c33;color:#c8d3e6;padding:clamp(40px,5vw,62px) 0 24px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:30px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer p,.site-footer li{font-size:.89rem;color:#a8b6cd}
+.site-footer li{margin-bottom:8px}
+.site-footer a:hover{color:#7cc8ff;text-decoration:underline}
+.footer-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:12px}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.83rem;color:#8797b1;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:90;width:46px;height:46px;border-radius:12px;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(29,78,216,.34);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:200;
+  background:#111827;color:#fff;padding:12px 22px;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:all .3s;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,28,51,.55);z-index:180;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:26px;width:min(520px,94vw);
+  box-shadow:0 26px 60px rgba(15,28,51,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:1.15rem;color:var(--brand-dark)}
+.modal label{display:block;font-size:.86rem;color:var(--ink-2);margin:12px 0 6px;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 13px;
+  font-family:inherit;font-size:.93rem;color:var(--ink);
+}
+.modal textarea{min-height:92px;resize:vertical}
+.modal-actions{display:flex;gap:12px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;gap:4px;
+    border-top:1px solid var(--line);padding-top:10px;margin-top:4px;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{display:block;padding:11px 14px}
+  .hero-stats{grid-template-columns:1fr}
+  .jump-form{grid-template-columns:1fr}
+  .jump-actions{grid-template-columns:1fr}
+  .grid-3,.grid-2,.factory-list{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="精工厂 首页">
+      <span class="logo-mark" aria-hidden="true">精</span>
+      <span>精工厂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#jump" class="active">快捷跳转</a>
+      <a href="#craft">工艺能力</a>
+      <a href="#factories">源头工厂</a>
+      <a href="#match">匹配流程</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">源头工厂直连 · 实时产能可查</span>
+        <h1>马上跳转到<span>精工厂</span>，一步直达精密制造源头</h1>
+        <p class="hero-lead">精工厂聚合CNC车铣、钣金折弯、精密压铸、注塑成型与非标定制产能，把分散在全国的优质工厂、设备清单与交期数据整理成可检索的入口。采购与工程师不必反复询价，输入工艺即可完成跳转与初步匹配。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#jump">立即开始跳转 →</a>
+          <a class="btn btn-ghost" href="#factories">浏览源头工厂</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>2400+</b><span>已接入源头工厂</span></div>
+          <div class="stat"><b>18</b><span>覆盖精密加工工艺</span></div>
+          <div class="stat"><b>4.2h</b><span>平均首次响应时长</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="精工厂精密加工车间内的数控机床正在对金属零件进行铣削加工" loading="lazy" width="900" height="675">
+        <figcaption>精工厂接入车间实景：五轴联动加工中心正在进行精密结构件铣削。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="jump">
+    <div class="container">
+      <div class="jump-panel">
+        <h2>马上跳转到精工厂</h2>
+        <p>选择你要找的工艺与区域，点击跳转即可进入对应的源头工厂集合页。系统会先返回一条跳转地址提示，方便你核对目标后再确认前往，避免误入无关页面。</p>
+        <div class="jump-form">
+          <input type="search" id="jumpKeyword" placeholder="输入工艺或零件名称，例如：CNC车削、铝型材、光学结构件" aria-label="输入工艺或零件关键词">
+          <select id="jumpRegion" aria-label="选择区域">
+            <option value="全国">全国</option>
+            <option value="长三角">长三角</option>
+            <option value="珠三角">珠三角</option>
+            <option value="京津冀">京津冀</option>
+            <option value="成渝">成渝</option>
+          </select>
+        </div>
+        <div class="jump-actions">
+          <input type="text" id="jumpPart" placeholder="补充需求：材质、精度、批量（可选）" aria-label="补充材质精度批量">
+          <button class="btn btn-jump" id="jumpBtn" type="button">马上跳转</button>
+          <button class="btn btn-ghost" id="copyJumpBtn" type="button">复制跳转链接</button>
+        </div>
+        <div class="jump-result" id="jumpResult" aria-live="polite">尚未生成跳转地址，请先填写关键词并点击“马上跳转”。</div>
+        <div class="jump-chips" aria-label="热门跳转词">
+          <button type="button" class="hot-chip" data-kw="CNC车削">CNC车削</button>
+          <button type="button" class="hot-chip" data-kw="五轴铣削">五轴铣削</button>
+          <button type="button" class="hot-chip" data-kw="钣金折弯">钣金折弯</button>
+          <button type="button" class="hot-chip" data-kw="精密压铸">精密压铸</button>
+          <button type="button" class="hot-chip" data-kw="注塑模具">注塑模具</button>
+          <button type="button" class="hot-chip" data-kw="表面处理">表面处理</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="craft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Capability</span>
+        <h2>精工厂覆盖的核心精密制造工艺</h2>
+        <p>工艺不同，适合的工厂也不同。精工厂按工艺把源头工厂分组，采购可以先按工艺缩小范围，再结合材质、精度与批量做二次筛选，减少跨工艺反复沟通的成本。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">车</div>
+          <h3>CNC车削与走心机</h3>
+          <p>适合轴类、套类、螺纹件与小型精密零件。精工厂收录了带自动送料与在线检测的工厂，适合中大批量稳定交付。</p>
+        </article>
+        <article class="card tint">
+          <div class="icon" aria-hidden="true">铣</div>
+          <h3>三轴与五轴铣削</h3>
+          <p>面向腔体、壳体、模具镶件等复杂结构。可查询设备行程、主轴转速与常用夹具，提前判断结构件能否一次装夹完成。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">钣</div>
+          <h3>钣金与激光切割</h3>
+          <p>激光下料、折弯、焊接与喷涂一体化产线，适合机箱机柜、支架外壳与小批量非标件，精工厂提供厚度与材质范围参考。</p>
+        </article>
+        <article class="card tint">
+          <div class="icon" aria-hidden="true">铸</div>
+          <h3>精密压铸与注塑</h3>
+          <p>铝合金、锌合金压铸与工程塑料注塑成型，覆盖模具开发、试模与量产阶段，支持按模具吨位与锁模力筛选。</p>
+        </article>
+      </div>
+      <div class="grid-3" style="margin-top:20px">
+        <article class="card">
+          <h3>表面处理与后工序</h3>
+          <p>阳极氧化、电镀、喷砂、钝化、丝印与组装。精工厂把后处理产能与主加工厂打包展示，避免多家外协造成交期不可控，也让报价更接近真实落地成本。</p>
+        </article>
+        <article class="card tint">
+          <h3>检测与质量能力</h3>
+          <p>三坐标、影像测量、粗糙度仪与气密测试等设备清单公开可查。精工厂鼓励工厂标注可提供的检测报告类型，帮助采购判断来料与出货检验能力。</p>
+        </article>
+        <article class="card">
+          <h3>小批量与打样</h3>
+          <p>研发阶段的打样需求往往量小、变更快。精工厂设置打样专区，聚合愿意接单件至几百件的小批量工厂，缩短从图纸到样件的等待时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="factories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Source Factories</span>
+        <h2>精工厂推荐的源头工厂名录</h2>
+        <p>以下为精工厂近期活跃的源头工厂样本，支持按工艺标签与关键词实时筛选。点击爱心可以收藏你关注的工厂，数据仅保存在当前浏览器。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="factorySearch" placeholder="搜索工厂名称、工艺或所在城市" aria-label="搜索工厂">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="车削">车削</button>
+        <button class="chip" data-filter="铣削">铣削</button>
+        <button class="chip" data-filter="钣金">钣金</button>
+        <button class="chip" data-filter="压铸">压铸</button>
+        <button class="chip" data-filter="注塑">注塑</button>
+      </div>
+      <div class="factory-list" id="factoryList">
+        <article class="factory" data-tags="车削 铣削 长三角">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="长三角精密车削工厂的自动化车床生产线" loading="lazy" width="800" height="450">
+          <div class="factory-body">
+            <div class="factory-tags"><span class="tag">车削</span><span class="tag teal">长三角</span><span class="tag">走心机</span></div>
+            <h3>锡山精工轴类制造</h3>
+            <p>专注直径2至42毫米的精密轴类零件，配备走心机与自动送料产线，可为连接器、传感器提供稳定批量交付，常备不锈钢与铜合金材料。</p>
+            <div class="factory-meta">
+              <span class="meta-info">所在地：<b>江苏无锡</b> · 最小起订 500 件</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">♡ 收藏 <span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="factory" data-tags="铣削 长三角">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=800&q=70" alt="五轴加工中心正在加工复杂金属壳体的精密铣削车间" loading="lazy" width="800" height="450">
+          <div class="factory-body">
+            <div class="factory-tags"><span class="tag">铣削</span><span class="tag teal">长三角</span><span class="tag">五轴</span></div>
+            <h3>苏州锋芒五轴加工</h3>
+            <p>五轴联动加工中心十二台，擅长光学结构件、航空铝合金腔体与薄壁壳体，支持一次装夹完成多面加工，交付前提供全尺寸检测报告。</p>
+            <div class="factory-meta">
+              <span class="meta-info">所在地：<b>江苏苏州</b> · 最小起订 20 件</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">♡ 收藏 <span class="count">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="factory" data-tags="钣金 珠三角">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=70" alt="珠三角钣金工厂激光切割与折弯加工的金属机箱" loading="lazy" width="800" height="450">
+          <div class="factory-body">
+            <div class="factory-tags"><span class="tag">钣金</span><span class="tag teal">珠三角</span><span class="tag">激光切割</span></div>
+            <h3>东莞恒折钣金制造</h3>
+            <p>拥有高功率激光切割机与百余副折弯模具，主打机箱机柜、设备外罩与安装支架，可承接单件打样到千台量产的完整流程。</p>
+            <div class="factory-meta">
+              <span class="meta-info">所在地：<b>广东东莞</b> · 支持来图来样</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">♡ 收藏 <span class="count">176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="factory" data-tags="压铸 珠三角">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="压铸车间内铝合金压铸件与铸造成型设备的实景" loading="lazy" width="800" height="450">
+          <div class="factory-body">
+            <div class="factory-tags"><span class="tag">压铸</span><span class="tag teal">珠三角</span><span class="tag">模具</span></div>
+            <h3>中山铸成精密压铸</h3>
+            <p>具备模具设计、压铸成型、去毛刺与喷涂产能，适合通信散热壳体与汽车结构件，锁模力覆盖160至800吨区间。</p>
+            <div class="factory-meta">
+              <span class="meta-info">所在地：<b>广东中山</b> · 自带模具车间</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">♡ 收藏 <span class="count">98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="factory" data-tags="注塑 京津冀">
+          <img src="https://images.unsplash.com/photo-1590959651373-a3db0f38a961?auto=format&fit=crop&w=800&q=70" alt="注塑工厂的精密注塑机正在生产工程塑料零件" loading="lazy" width="800" height="450">
+          <div class="factory-body">
+            <div class="factory-tags"><span class="tag">注塑</span><span class="tag teal">京津冀</span><span class="tag">精密模具</span></div>
+            <h3>廊坊精模注塑成型</h3>
+            <p>专注连接器、开关外壳与精密齿轮的注塑成型，配备洁净车间与在线机械手取件，可配合小批量试模与快速改模。</p>
+            <div class="factory-meta">
+              <span class="meta-info">所在地：<b>河北廊坊</b> · 最小起订 300 件</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">♡ 收藏 <span class="count">142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="factory" data-tags="车削 铣削 成渝">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="成渝地区精密加工工厂的数控设备与金属零件展示" loading="lazy" width="800" height="450">
+          <div class="factory-body">
+            <div class="factory-tags"><span class="tag">车削</span><span class="tag">铣削</span><span class="tag teal">成渝</span></div>
+            <h3>璧山协作精密件</h3>
+            <p>车铣复合加工为主，适合液压阀块、气动元件与自动化设备的非标零部件，兼顾品质稳定与加工费用控制。</p>
+            <div class="factory-meta">
+              <span class="meta-info">所在地：<b>重庆璧山</b> · 非标定制优先</span>
+              <button class="like-btn" type="button" data-like aria-pressed="false">♡ 收藏 <span class="count">87</span></button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" style="display:none">没有找到匹配的源头工厂，试试更换关键词或清空筛选条件。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="match">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>从跳转到交付：精工厂的四步匹配流程</h2>
+        <p>马上跳转到精工厂之后，需求会沿着清晰的路径流转。每一步都有可核对的信息，减少反复确认与信息丢失。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>输入工艺与零件特征</h3>
+          <p>填写工艺类别、材质、精度与批量范围。系统据此生成跳转地址，并提示可选的源头工厂分组。</p>
+        </article>
+        <article class="step">
+          <h3>查看工厂能力与设备</h3>
+          <p>在匹配结果中查看工厂的设备清单、常用材料、检测手段与可接单量级，先判断是否契合再进行沟通。</p>
+        </article>
+        <article class="step">
+          <h3>发起询价与打样</h3>
+          <p>通过精工厂的入口提交图纸与技术要求，工厂在约定时间内反馈工艺评估、报价与打样周期。</p>
+        </article>
+        <article class="step">
+          <h3>试产验证与量产</h3>
+          <p>样件确认后进入小批量试产，验证稳定性和交付节奏，再逐步放量。所需检测报告可随批次提供。</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:26px">
+        <article class="card">
+          <h3>为什么采购愿意用精工厂做跳转入口</h3>
+          <p>传统找厂流程依赖熟人推荐与零散黄页，信息更新慢、设备与产能描述失真。精工厂把工艺类别、设备参数与地域集中呈现，让采购在几分钟内完成初步筛选，再去对接确认，把时间花在真正需要判断的地方。</p>
+        </article>
+        <article class="card tint">
+          <h3>面向工程师的实用细节</h3>
+          <p>精工厂在工厂信息中保留了最大加工尺寸、可加工材质清单与常见公差范围等工程细节。这些参数能够帮助工程师判断图纸是否需要调整，减少因为结构无法加工而返工的情况。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2>精密制造行业资讯与选厂观察</h2>
+        <p>围绕设备升级、交期变化与材料行情，精工厂整理与采购决策相关的动态，供你在跳转选厂前做一个快速参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>五轴加工产能向长三角与成渝双区集中</h3>
+          <p>近期设备投放数据显示，五轴联动加工中心的新增主要集中在长三角和成渝地区，航空结构件与光学件的打样交付周期普遍缩短。精工厂在对应分组中同步更新了可承接五轴加工的小批量工厂名单。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>铝材与铜合金价格波动，报价有效期普遍收窄</h3>
+          <p>受原材料行情影响，部分精密车削工厂把报价有效期由三十天调整为十五天。精工厂建议采购在下单前确认材料牌号与库存归属，避免因行情变化造成成本偏差。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <h3>小批量打样订单比例上升，工厂接单策略调整</h3>
+          <p>研发型客户的小批量需求明显增加，越来越多工厂愿意开放百件以下的试产窗口，并通过标准化夹具降低换线成本。精工厂打样专区已按最小起订量重新分层。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-24">2026年10月24日</time>
+          <h3>检测报告成为源头工厂竞争要素</h3>
+          <p>三坐标与影像测量的普及让出厂检测数据更易获取。采购在对标工厂时，已不只关注价格，也开始核对检测设备型号与报告出具周期，这成为精工厂工厂详情的重点展示项。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于马上跳转到精工厂的常见问题</h2>
+        <p>下面整理了采购与工程师在跳转前最常问到的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“马上跳转到精工厂”会跳到什么页面？</summary>
+          <p>跳转目标是精工厂按你填写的工艺、区域与零件特征生成的源头工厂集合页。页面会展示匹配的工厂名称、所在地、设备能力与可接单量级，你可以继续筛选后再决定联系哪一家。</p>
+        </details>
+        <details>
+          <summary>精工厂的工厂信息是否真实可查？</summary>
+          <p>精工厂会对工厂的工艺类别、设备清单与常用材料做人工核对，并保留联系方式与驻地的对应关系。工厂信息更新后会在详情中标注最近更新时间，便于采购判断时效。</p>
+        </details>
+        <details>
+          <summary>没有图纸也能先跳转吗？</summary>
+          <p>可以。即使暂时只有零件功能描述、参考尺寸或照片，也可以先跳转查看具备相似工艺能力的工厂，再据此准备正式图纸与技术条件，沟通效率往往更高。</p>
+        </details>
+        <details>
+          <summary>为什么不同工艺要分开跳转？</summary>
+          <p>车削、铣削、钣金、压铸与注塑对应的设备与经验差别很大。把工艺分开跳转，能够避免把不相关的产能推给采购，也让工厂在看到需求时更容易判断能否承接。</p>
+        </details>
+        <details>
+          <summary>收藏工厂后数据保存在哪里？</summary>
+          <p>收藏状态仅保存在当前浏览器的本地存储中，不会上传到服务器。更换设备或清理浏览器数据后需要重新收藏，这样可以避免账号体系带来的额外操作负担。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>准备好把需求交给源头工厂了吗？</h2>
+          <p>点击马上跳转到精工厂，输入你要加工的零件特征与批量范围，直接查看可承接的精密制造源头工厂。也可以先提交一份采购需求，由精工厂协助梳理工艺路线与匹配建议。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#jump">马上跳转</a>
+          <button class="btn btn-ghost" id="openDemand" type="button">提交采购需求</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">精</span>精工厂</div>
+        <p>精工厂是面向采购与工程师的精密制造源头工厂导航平台，帮助用户马上跳转到精工厂的对应分组页，快速检索可承接的加工产能。</p>
+      </div>
+      <div>
+        <h3>工艺入口</h3>
+        <ul>
+          <li><a href="#craft">CNC车削加工</a></li>
+          <li><a href="#craft">五轴铣削加工</a></li>
+          <li><a href="#craft">钣金激光切割</a></li>
+          <li><a href="#craft">压铸与注塑成型</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#jump">快捷跳转</a></li>
+          <li><a href="#factories">源头工厂名录</a></li>
+          <li><a href="#match">匹配流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>工作时间：周一至周六 08:30–18:00</li>
+          <li>服务热线：400-800-6000</li>
+          <li>服务邮箱：service@jinggongchang.example</li>
+          <li>工厂入驻与信息更新请联系平台客服</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精工厂 · 精密制造源头工厂导航</span>
+      <span>马上跳转到精工厂，让选厂更省一步</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="demandModal" role="dialog" aria-modal="true" aria-labelledby="demandTitle">
+  <div class="modal">
+    <h3 id="demandTitle">提交采购需求</h3>
+    <p style="font-size:.9rem;color:#6b7280">填写基本信息后，精工厂会依据工艺与批量为你匹配可承接的源头工厂。</p>
+    <label for="dName">联系人</label>
+    <input id="dName" type="text" placeholder="请输入姓名">
+    <label for="dCraft">工艺类别</label>
+    <input id="dCraft" type="text" placeholder="例如：CNC车削 / 钣金折弯">
+    <label for="dDetail">需求描述</label>
+    <textarea id="dDetail" placeholder="材质、精度、数量与交期要求"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeDemand" type="button">取消</button>
+      <button class="btn btn-primary" id="submitDemand" type="button">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer;
+  var toastEl = document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 跳转功能 */
+  var jumpKeyword = document.getElementById('jumpKeyword');
+  var jumpRegion = document.getElementById('jumpRegion');
+  var jumpPart = document.getElementById('jumpPart');
+  var jumpResult = document.getElementById('jumpResult');
+  var jumpBtn = document.getElementById('jumpBtn');
+  var copyJumpBtn = document.getElementById('copyJumpBtn');
+  var lastLink = '';
+
+  function buildJump(){
+    var kw = jumpKeyword.value.trim();
+    var region = jumpRegion.value;
+    var part = jumpPart.value.trim();
+    if(!kw){
+      jumpResult.innerHTML = '<strong>提示：</strong>请先输入工艺或零件名称，例如“CNC车削”。';
+      lastLink = '';
+      return;
+    }
+    var url = 'https://www.jinggongchang.example/go?craft=' + encodeURIComponent(kw)
+            + '&area=' + encodeURIComponent(region)
+            + (part ? '&spec=' + encodeURIComponent(part) : '');
+    lastLink = url;
+    jumpResult.innerHTML = '<strong>已生成跳转地址：</strong><span style="word-break:break-all">' + url + '</span>';
+  }
+
+  jumpBtn.addEventListener('click', function(){
+    buildJump();
+    if(lastLink){ toast('已生成精工厂跳转地址，可核对后前往'); }
+  });
+  jumpKeyword.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); jumpBtn.click(); }
+  });
+  document.querySelectorAll('.hot-chip').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      jumpKeyword.value = btn.getAttribute('data-kw');
+      buildJump();
+      toast('已填入“' + btn.getAttribute('data-kw') + '”');
+      jumpKeyword.focus();
+    });
+  });
+  copyJumpBtn.addEventListener('click', function(){
+    if(!lastLink){ buildJump(); }
+    if(!lastLink){ toast('请先输入关键词生成跳转地址'); return; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastLink).then(function(){ toast('跳转链接已复制到剪贴板'); }, function(){ fallbackCopy(lastLink); });
+    } else { fallbackCopy(lastLink); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('跳转链接已复制到剪贴板'); }
+    catch(err){ toast('复制失败，请手动选择链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 工厂筛选 + 搜索 */
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var factorySearch = document.getElementById('factorySearch');
+  var factories = Array.prototype.slice.call(document.querySelectorAll('.factory'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = factorySearch.value.trim().toLowerCase();
+    var visible = 0;
+    factories.forEach(function(f){
+      var tags = (f.getAttribute('data-tags') || '').toLowerCase();
+      var text = f.textContent.toLowerCase();
+      var okFilter = (currentFilter === 'all') || tags.indexOf(currentFilter.toLowerCase()) > -1;
+      var okKw = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = okFilter && okKw;
+      f.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  factorySearch.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 收藏（点赞） */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : (n > 0 ? n - 1 : 0);
+      btn.firstChild.textContent = liked ? '♥ 已收藏 ' : '♡ 收藏 ';
+      toast(liked ? '已收藏该源头工厂' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 需求弹窗 */
+  var modal = document.getElementById('demandModal');
+  document.getElementById('openDemand').addEventListener('click', function(){
+    modal.classList.add('open');
+    document.getElementById('dName').focus();
+  });
+  document.getElementById('closeDemand').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ modal.classList.remove('open'); }
+  });
+  document.getElementById('submitDemand').addEventListener('click', function(){
+    var name = document.getElementById('dName').value.trim();
+    var craft = document.getElementById('dCraft').value.trim();
+    if(!name || !craft){
+      toast('请至少填写联系人与工艺类别');
+      return;
+    }
+    modal.classList.remove('open');
+    toast('需求已提交，精工厂会尽快与你联系');
+    document.getElementById('dName').value = '';
+    document.getElementById('dCraft').value = '';
+    document.getElementById('dDetail').value = '';
+  });
+
+  /* 初始渲染 */
+  applyFilter();
+  jumpKeyword.value = 'CNC车削';
+  buildJump();
+})();
+</script>
+</body>
+</html>
